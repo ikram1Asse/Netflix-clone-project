@@ -1,49 +1,37 @@
 # Netflix Clone
 
-A React-based Netflix clone web application built as a class project. This project demonstrates modern React development with components, state management, API integration, and responsive design.
+A Netflix-inspired web application built with "React" as a class project.  
+This project demonstrates component-based architecture, API data handling, and responsive UI design.
 
-## 🚀 Features
+---
 
-- **Dynamic Hero Section**: Featured movie display with backdrop and details
-- **Movie Rows**: Categorized movie listings with horizontal scrolling
-- **Search Functionality**: Search through movies with real-time results
-- **Movie Modals**: Detailed movie information with trailers and ratings
-- **Random Movie Selector**: Discover random movies from the collection
-- **Responsive Design**: Optimized for desktop and mobile viewing
-- **Poster Management**: Automated scripts for downloading movie posters
+## Features
 
-## 🛠️ Technologies Used
+- Dynamic hero section with featured movie
+- Categorized movie rows with horizontal scrolling
+- Search functionality with real-time filtering
+- Movie detail modal with description and ratings
+- Random movie selection feature
+- Fully responsive design (desktop & mobile)
 
-- **React 18**: Modern React with hooks and functional components
-- **Axios**: HTTP client for API requests
-- **CSS Modules**: Scoped styling for components
-- **Create React App**: Build setup and development server
-- **The Movie Database (TMDB)**: Movie data and image sources
 
-## 📦 Installation
+## Technologies Used
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/your-username/netflix-clone.git
-   cd netflix-clone
-   ```
+- React 18
+- Axios
+- CSS
+- Create React App
+- The Movie Database (TMDB) API
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
 
-3. **Download movie posters (optional but recommended):**
-   ```bash
-   npm run download-posters
-   ```
+##  Installation
 
-4. **Download favicon (optional):**
-   ```bash
-   npm run download-favicon
-   ```
+1. Clone the repository:
+```bash
+git clone https://github.com/ikram1Asse/Netflix-clone-project.git
+cd Netflix-clone-project
 
-## 🚀 Usage
+## Usage
 
 1. **Start the development server:**
    ```bash
@@ -79,19 +67,15 @@ netflix-clone/
 │   │   └── movieUtils.js # Utility functions
 │   ├── App.js           # Main app component
 │   └── index.js         # App entry point
-├── scripts/
-│   ├── download-posters.js  # Poster download script
-│   └── download-favicon.js  # Favicon download script
 └── package.json
 ```
 
-## 📜 Available Scripts
+##  Available Scripts
 
 - `npm start` - Runs the app in development mode
 - `npm test` - Launches the test runner
 - `npm run build` - Builds the app for production
-- `npm run download-posters` - Downloads missing movie posters
-- `npm run download-favicon` - Downloads favicon
+
 
 ## 🎯 Key Components
 
